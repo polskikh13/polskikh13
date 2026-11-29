@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d28d9,100:a855f7&height=180&section=header&text=Rostislav%20Polskikh&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=sysadmin%20%E2%80%A2%20DevOps%20%E2%80%A2%20network%20%26%20systems%20dev&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6d28d9,100:a855f7&height=180&section=header&text=Rostislav%20Polskikh&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=sysadmin%20%E2%80%A2%20DevOps%20%E2%80%A2%20network%20and%20systems%20dev&descAlignY=58&descSize=16" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Hyper-V+%7C+Proxmox+%7C+ESXi;MikroTik+%2F+RouterOS+%2F+WireGuard;Rust+%26+C%2B%2B%3A+NGFW%2C+%D1%88%D0%BB%D1%8E%D0%B7%D1%8B%2C+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D1%8B" alt="Typing SVG" /></a>
 
